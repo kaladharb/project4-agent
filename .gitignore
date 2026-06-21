@@ -43,3 +43,6 @@ Thumbs.db
 
 # Node.js
 node_modules/
+
+# Evaluation artifacts
+ambient-expense-agent/artifacts/
